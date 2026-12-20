@@ -4,7 +4,7 @@
 
 ## 选一种使用方式
 
-1. **导入文件**　打开 [model-character-v6.skill](../downloads/model-character-v6.skill)，用 GitHub 的原始文件下载按钮保存。仅在客户端明确支持导入这种 ZIP 格式的 .skill 时使用。
+1. **导入文件**　前往 [ModeCreater 的爱发电主页](https://ifdian.net/a/modecreater) 了解项目或支持开发。已有 `model-character-v6.skill` 文件时，请先确认客户端支持导入 ZIP 格式的 `.skill` 文件，再选择该文件导入。
 2. **使用目录**　从仓库复制整个 `skills/model-character/` 到客户端指定的技能目录，保持 `model-character/SKILL.md` 和三个子目录的相对位置。不要再套一层同名文件夹。按客户端说明重新加载并确认识别名称 `model-character`。
 3. **人工执行**　直接阅读入口与对应参考，按阶段记录已确认项、授权范围、待测项和证据。单独运行脚本也无需安装技能。
 

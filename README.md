@@ -4,7 +4,7 @@
 
 <p align="center">用一句话说出想法，选轮廓，看三视图。<br>从 Blender 建模、绑定到 UE5 导入检查，每一步都能停下来审稿。</p>
 
-<p align="center"><a href="downloads/model-character-v6.skill"><strong>获取建模 Skill v6</strong></a>　 · 　<a href="docs/getting-started.md">快速开始</a>　 · 　<a href="docs/lunara.md">月兔制作手记</a></p>
+<p align="center"><a href="https://ifdian.net/a/modecreater"><strong>在爱发电支持 ModeCreater</strong></a>　 · 　<a href="docs/getting-started.md">快速开始</a>　 · 　<a href="docs/lunara.md">月兔制作手记</a></p>
 
 ![月兔初版与最终版 R03 的同机位侧脸。看额头、下颌和一层层展开的颊毛。](assets/campaign/profile.png)
 
@@ -18,14 +18,18 @@
 
 > 请用 **$model-character** 帮我做一位修补时间的魔法师。他的左腰挂着一枚停走的怀表。先问我一个问题，再给我三个不同的剪影。等我选好，再画正、侧、背三视图。
 
-[![下一位主角，由你来定。获取 Model Character v6 建模 Skill。](assets/campaign/start.png)](downloads/model-character-v6.skill)
+[![下一位主角，由你来定。点击前往 ModeCreater 的爱发电主页。](assets/campaign/start.png)](https://ifdian.net/a/modecreater)
+
+<p align="center">点击横幅，前往 ModeCreater 的爱发电主页。</p>
 
 <p align="center">技能包提供制作流程与检查脚本，不含月兔模型、生成模型权重或 API 密钥。</p>
 
 <details>
 <summary><strong>安装与使用</strong>　·　有三视图也可以直接开始</summary>
 
-下载 [model-character-v6.skill](downloads/model-character-v6.skill)，在支持该格式的客户端中导入。也可以把仓库内 `skills/model-character/` 整个目录放入客户端的技能目录。绘图、三维制作和引擎检查分别需要对应的工具环境。
+欢迎来 [爱发电](https://ifdian.net/a/modecreater) 支持 Model Character 的后续开发。
+
+已有 `model-character-v6.skill` 文件时，可在支持该格式的客户端中导入。也可以把仓库内 `skills/model-character/` 整个目录放入客户端的技能目录。绘图、三维制作和引擎检查分别需要对应的工具环境。
 
 已有三视图时，试试这一句。
 
