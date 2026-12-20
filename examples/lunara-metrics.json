@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-20",
+  "source_files_included": false,
+  "glb": [
+    {
+      "file": "Lunara_Rig.glb",
+      "sha256": "942816ae279bb3e403836bd2fea5b6d1edc9a90cf1b7b168899b59c51169230c",
+      "triangles": 36780,
+      "joints": 34,
+      "meshes": 1,
+      "materials": 4,
+      "animations": 1,
+      "last_time_s": 3.0416666666666665
+    },
+    {
+      "file": "Lunara_Far.glb",
+      "sha256": "5c35580cb3c777a1d09c205413bc626fb8ccaf89c5b3bf5ab4610c764439c3c0",
+      "triangles": 12402,
+      "joints": 34,
+      "meshes": 1,
+      "materials": 4,
+      "animations": 1,
+      "last_time_s": 3.0416666666666665
+    },
+    {
+      "file": "Lunara_R03_Near.glb",
+      "sha256": "635f907aaacf498c86472ddeaa1ed61b3ab1f28fd521ecf3a5f2277bcc2ba619",
+      "triangles": 202154,
+      "joints": 42,
+      "meshes": 128,
+      "materials": 16,
+      "animations": 1,
+      "last_time_s": 3
+    },
+    {
+      "file": "Lunara_R03_Far.glb",
+      "sha256": "86d10414fbd2b26b6e6a923bc79ece9458c0f0a5f108b50cde8c32619f50874a",
+      "triangles": 15972,
+      "joints": 42,
+      "meshes": 9,
+      "materials": 6,
+      "animations": 1,
+      "last_time_s": 3
+    }
+  ],
+  "measurement": {
+    "tool": "compare_views.py",
+    "alpha_threshold": 128,
+    "band_fraction_from_foreground_top": [
+      0,
+      0.28
+    ],
+    "scale": "median foreground height",
+    "translation": "bottom + horizontal bbox centre"
+  },
+  "reference_sets": {
+    "r03": {
+      "mask_sha256": {
+        "front": "3f9ceb552279f094ddfc9a9baa138eaa06ddf44b1bea946604c16e63924a58e9",
+        "left": "eec2b4fbed49617107dec74b2c4e52ce4e9fac3d6ab2300683d025e64c8a65a8",
+        "back": "2120005d4f2c0a076cc6714b48ea6a488c9c4b158bf2bdd2eb853a15667253dc"
+      },
+      "scores": [
+        {
+          "file": "Lunara_Rig.glb",
+          "iou": {
+            "front": 0.92753,
+            "left": 0.80046,
+            "back": 0.90588,
+            "left_upper_28": 0.44826
+          }
+        },
+        {
+          "file": "Lunara_R03_Near.glb",
+          "iou": {
+            "front": 0.87833,
+            "left": 0.70658,
+            "back": 0.90452,
+            "left_upper_28": 0.64759
+          }
+        }
+      ]
+    },
+    "r01": {
+      "mask_sha256": {
+        "front": "9e64b410eccf0e24deb6cce63ed2179b9393c6ecf57afe0fa83c45f64ff14c08",
+        "left": "3f70cf1f8176473defe89c8c81d199abeab72c1a6753ffdfbe8137c5608334df",
+        "back": "c7365de5918dd9d8194eeb65769504a439c93ffb01d470b07158c33aafec789c"
+      },
+      "scores": [
+        {
+          "file": "Lunara_Rig.glb",
+          "iou": {
+            "front": 0.93135,
+            "left": 0.70043,
+            "back": 0.9033,
+            "left_upper_28": 0.45403
+          }
+        },
+        {
+          "file": "Lunara_R03_Near.glb",
+          "iou": {
+            "front": 0.88443,
+            "left": 0.78879,
+            "back": 0.90443,
+            "left_upper_28": 0.76732
+          }
+        }
+      ]
+    }
+  },
+  "archived_blink_check": {
+    "angles_deg": [
+      0,
+      45,
+      -45,
+      90,
+      -90
+    ],
+    "source_fps": 24,
+    "open_frame": 1,
+    "closed_frame": 41,
+    "near_open": [
+      3556,
+      3055,
+      3055,
+      2285,
+      2286
+    ],
+    "far_open": [
+      3484,
+      3013,
+      3017,
+      2255,
+      2256
+    ],
+    "near_closed": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "far_closed": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

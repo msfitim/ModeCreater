@@ -1,0 +1,5 @@
+# Optional GLB checks only. Tested on Python 3.10.9.
+numpy==1.26.4
+opencv-python==4.11.0.86
+trimesh==4.6.10
+scipy==1.15.3

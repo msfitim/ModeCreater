@@ -1,0 +1,42 @@
+{
+  "tolerance_px": 3,
+  "views": {
+    "front": {
+      "bbox": [
+        20,
+        10,
+        100,
+        130
+      ],
+      "landmarks": {
+        "ear.R": [
+          40,
+          36
+        ]
+      },
+      "parts": [
+        "ear.R",
+        "ear.L",
+        "pin.R"
+      ]
+    },
+    "right": {
+      "bbox": [
+        5,
+        14,
+        145,
+        134
+      ],
+      "landmarks": {
+        "ear.R": [
+          95,
+          40
+        ]
+      },
+      "parts": [
+        "ear.R",
+        "pin.R"
+      ]
+    }
+  }
+}
